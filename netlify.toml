@@ -1,0 +1,8 @@
+[build]
+  base = "kb-wholesale-center"
+  publish = "."
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Cache-Control = "no-cache"
